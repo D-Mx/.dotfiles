@@ -5,8 +5,8 @@
 #   - symlinks ~/Library/Application Support/Cursor/User/{settings,keybindings}.json
 #     to the tracked versions under cursor/ide/.
 #
-# AI agent/skill/rule content for Cursor lives under agents/ (Cursor reads
-# ~/.agents natively).
+# AI agent/skill/rule content for Cursor lives in the separate ~/.agents repo
+# (Cursor reads ~/.agents natively).
 
 set -e
 

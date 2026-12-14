@@ -5,7 +5,7 @@
 #
 # Project-scope allowlist for working inside the dotfiles repo lives at
 # .dotfiles/.claude/settings.local.json (different concern, not touched here).
-# The ~/.claude/agents symlink is owned by the agents/ topic.
+# The ~/.claude/agents symlink is managed by the separate ~/.agents repo.
 
 set -e
 
